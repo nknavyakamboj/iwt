@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Validated Registration</title>
+</head>
+<body>
+<h1>Validated Student Registration</h1>
+<form action="#" method="get">
+  <p><label for="name">Full name (2 to 50 characters)</label><br>
+    <input id="name" name="name" required
+      minlength="2" maxlength="50" autocomplete="name"></p>
+  <p><label for="email">Email</label><br>
+    <input id="email" name="email" type="email" required></p>
+  <p><label for="password">Password (8 to 30 characters)</label><br>
+    <input id="password" type="password" required
+      minlength="8" maxlength="30" autocomplete="new-password"></p>
+  <p><label for="phone">Phone (10 digits)</label><br>
+    <input id="phone" name="phone" type="tel" required
+      pattern="[0-9]{10}" inputmode="numeric"
+      title="Enter exactly 10 digits"></p>
+  <p><label for="age">Age (16 to 60)</label><br>
+    <input id="age" name="age" type="number" required
+      min="16" max="60" step="1"></p>
+  <p><label for="course">Course</label>
+    <select id="course" name="course" required>
+      <option value="">Select a course</option>
+      <option value="cse">BE CSE</option>
+    </select></p>
+  <p><label><input type="checkbox" required>
+    I confirm that the information is correct.</label></p>
+  <button type="submit">Validate and submit</button>
+</form>
+</body>
+</html>
+

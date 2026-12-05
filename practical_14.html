@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Responsive Food Menu</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 1rem; font: 1rem/1.5 Arial, sans-serif; }
+.menu { display: flex; flex-direction: row; flex-wrap: wrap;
+        justify-content: center; align-items: stretch; gap: 1rem; }
+.item { flex: 1 1 220px; max-width: 360px; padding: 1rem;
+        background: #fff4df; border: 1px solid #805300; }
+@media (max-width: 480px) {
+  .menu { flex-direction: column; }
+  .item { flex-basis: auto; max-width: none; }
+}
+</style>
+</head>
+<body>
+<h1>Campus Cafe Menu</h1>
+<main class="menu">
+  <article class="item"><h2>Veg Sandwich</h2>
+    <p>Fresh vegetables and toasted bread.</p><b>INR 80</b></article>
+  <article class="item"><h2>Paneer Wrap</h2>
+    <p>Paneer with a fresh salad filling.</p><b>INR 120</b></article>
+  <article class="item"><h2>Fruit Bowl</h2>
+    <p>Seasonal fresh fruit.</p><b>INR 90</b></article>
+  <article class="item"><h2>Lemonade</h2>
+    <p>A refreshing citrus drink.</p><b>INR 50</b></article>
+</main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Optimized College Event</title>
+<link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+<header><h1>Campus Connect</h1></header>
+<main>
+  <section><h2>Event Highlights</h2>
+    <picture>
+      <source type="image/webp" srcset="event-480.webp 480w,
+        event-960.webp 960w" sizes="(max-width: 600px) 100vw, 960px">
+      <img src="event-960.jpg" width="960" height="540"
+           alt="Students participating in a campus workshop"
+           fetchpriority="high" decoding="async">
+    </picture>
+  </section>
+  <section><h2>Event Gallery</h2>
+    <img src="gallery.jpg" width="640" height="360"
+         alt="Student project exhibition" loading="lazy"
+         decoding="async">
+  </section>
+  <section><h2>Preview Video</h2>
+    <video controls preload="none" poster="event-960.jpg"
+           width="960" height="540">
+      <source src="preview.mp4" type="video/mp4">
+      <track kind="captions" src="captions.vtt"
+             srclang="en" label="English" default>
+      <a href="preview.mp4">Download the preview</a>
+    </video>
+  </section>
+</main>
+</body>
+</html>

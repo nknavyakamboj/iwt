@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Accessible Student Portal</title>
+<style>
+body { font: 1rem/1.6 Arial, sans-serif; color: #172536;
+       background: white; margin: 1.5rem; }
+.skip { position: absolute; top: -100px; left: 1rem; }
+.skip:focus { top: 0; background: white; padding: .5rem; }
+:focus-visible { outline: 3px solid #8a3b00;
+                 outline-offset: 3px; }
+input, button { padding: .5rem; margin: .5rem 0; }
+img { max-width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><h1>Accessible Student Portal</h1></header>
+<nav aria-label="Main navigation">
+  <a href="#profile">Profile</a> | <a href="#contact">Contact</a>
+</nav>
+<main id="main" tabindex="-1">
+  <section id="profile"><h2>Student Profile</h2>
+    <img src="campus.jpg" width="320" height="180"
+         alt="Main entrance of the university campus">
+    <p>Navya Kamboj | 2610990460</p>
+  </section>
+  <section id="contact"><h2>Contact Preferences</h2>
+    <form action="#">
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" required
+             aria-describedby="emailHelp" autocomplete="email">
+      <p id="emailHelp">Enter an address you check regularly.</p>
+      <fieldset><legend>Preferred contact method</legend>
+        <label><input type="radio" name="contact"
+          value="email" checked> Email</label>
+        <label><input type="radio" name="contact"
+          value="phone"> Phone</label>
+      </fieldset>
+      <button type="submit">Save preferences</button>
+    </form>
+  </section>
+</main>
+<footer><p>Student support portal</p></footer>
+</body>
+</html>

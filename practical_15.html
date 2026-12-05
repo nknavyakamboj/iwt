@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Responsive Campus News</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.6 Arial, sans-serif; }
+header, footer { padding: 3vw; background: #163b6b; color: white; }
+h1 { font-size: clamp(1.8rem, 4vw, 3rem); }
+.news { width: 92vw; max-width: 75rem; margin: 2rem auto;
+        display: grid; grid-template-columns: 1fr; gap: 1rem; }
+article { min-width: 0; padding: 1.2em; background: #edf2fa; }
+@media (min-width: 600px) {
+  .news { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1000px) {
+  .news { grid-template-columns: repeat(3, 1fr); }
+}
+</style>
+</head>
+<body>
+<header><h1>Campus News</h1></header>
+<main class="news">
+  <article><h2>Technology Workshop</h2>
+    <p>Students explore new web technologies.</p></article>
+  <article><h2>Sports Update</h2>
+    <p>Interdepartmental competitions begin this week.</p></article>
+  <article><h2>Library Notice</h2>
+    <p>Discover the latest digital learning resources.</p></article>
+</main>
+<footer><p>Campus News Desk</p></footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Transforms Transitions and Animation</title>
+<style>
+body { font: 1rem/1.5 Arial, sans-serif; margin: 2rem; }
+.card { width: min(320px, 90%); padding: 1rem;
+        border: 1px solid #aaa; transition: transform .3s ease; }
+.card:hover, .card:focus { transform: translateY(-8px); }
+img { width: 100%; height: auto; transition: transform .3s; }
+img:hover { transform: scale(1.03) rotate(1deg); }
+button { padding: .7rem; background: #163b6b; color: white;
+         transition: background .3s, transform .3s; }
+button:hover, button:focus { background: #285b91;
+                            transform: scale(1.05); }
+.badge { display: inline-block; animation: pulse 2s infinite; }
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important;
+                         transition: none !important; }
+  .card:hover, .card:focus, img:hover,
+  button:hover, button:focus { transform: none; }
+}
+</style>
+</head>
+<body>
+<h1>Web Design Showcase</h1>
+<article class="card" tabindex="0">
+  <img src="campus.jpg" alt="University campus"
+       width="320" height="180">
+  <h2>Explore Campus</h2>
+  <p>Hover over or focus this card to see the transform.</p>
+  <button type="button">Explore demo</button>
+</article>
+<p class="badge">New workshop</p>
+</body>
+</html>
+

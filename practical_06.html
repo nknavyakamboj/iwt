@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+</head>
+<body>
+<h1>Student Registration</h1>
+<form action="#" method="get">
+  <p><label for="name">Full name</label><br>
+    <input id="name" name="name" type="text"></p>
+  <p><label for="password">Password</label><br>
+    <input id="password" type="password"></p>
+  <fieldset><legend>Study mode</legend>
+    <label><input type="radio" name="mode"
+      value="regular" checked> Regular</label>
+    <label><input type="radio" name="mode"
+      value="part-time"> Part time</label>
+  </fieldset>
+  <fieldset><legend>Interests</legend>
+    <label><input type="checkbox" name="interest"
+      value="coding"> Coding</label>
+    <label><input type="checkbox" name="interest"
+      value="design"> Design</label>
+  </fieldset>
+  <p><label for="course">Course</label>
+    <select id="course" name="course">
+      <option value="cse">BE CSE</option>
+      <option value="it">BE IT</option>
+    </select></p>
+  <p><label for="address">Address</label><br>
+    <textarea id="address" name="address" rows="3"></textarea></p>
+  <button type="submit">Register</button>
+  <button type="reset">Clear</button>
+</form>
+</body>
+</html>

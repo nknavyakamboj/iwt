@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Corrected College Webpage</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 Arial, sans-serif; }
+header, nav { padding: 1rem; }
+.layout { display: flex; align-items: flex-start;
+          gap: 1rem; padding: 1rem; }
+.layout > section { flex: 1; min-width: 0; padding: 1rem;
+                    border: 1px solid #ccc; }
+@media (max-width: 600px) {
+  .layout { flex-direction: column; }
+  .layout > section { width: 100%; }
+}
+</style>
+</head>
+<body>
+<header><h1>College Information</h1></header>
+<nav aria-label="Main navigation">
+  <a href="#about">About</a> | <a href="#contact">Contact</a>
+</nav>
+<main class="layout">
+  <section id="about"><h2>About Our College</h2>
+    <p>Learn through courses, projects and practical work.</p>
+  </section>
+  <section id="contact"><h2>Contact</h2>
+    <p>Visit the department office for student support.</p>
+  </section>
+</main>
+</body>
+</html>
+

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Selectors and Specificity</title>
+<style>
+body { font-family: Georgia, serif; color: #222; }
+p { color: #444; }                    /* Element */
+.detail { color: green; }              /* Class */
+#roll { color: #9c1c24; }              /* ID */
+a[href^="https"] { font-weight: bold; } /* Attribute */
+.profile > h1 { text-transform: uppercase; } /* Child */
+.profile section p { font-style: italic; } /* Descendant */
+h1, h2 { letter-spacing: 1px; }        /* Grouping */
+</style>
+</head>
+<body>
+<main class="profile">
+  <h1>Navya Kamboj</h1>
+  <p>Element selector and inherited font.</p>
+  <p class="detail">Class selector styles this paragraph.</p>
+  <p id="roll" class="detail">Roll number: 2610990460</p>
+  <a href="https://www.chitkara.edu.in/">University website</a>
+  <section><h2>Skills</h2><p>HTML5 and CSS3</p></section>
+</main>
+</body>
+</html>

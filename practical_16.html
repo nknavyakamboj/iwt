@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Pseudo Classes and Elements</title>
+<style>
+body { font: 1rem/1.5 Arial, sans-serif; margin: 2rem; }
+.notices { list-style: none; padding: 0; }
+.notices li { padding: .5rem; }
+.notices li:nth-child(odd) { background: #edf2fa; }
+.notices li::before { content: "Notice: "; font-weight: bold; }
+.resource::after { content: " (external site)"; font-size: .85em; }
+button:hover { background: #163b6b; color: white; }
+input:focus { outline: 3px solid #8a3b00; }
+input:invalid:not(:placeholder-shown) { border: 2px solid #a00000; }
+::selection { color: white; background: #163b6b; }
+</style>
+</head>
+<body>
+<h1>Course Notices</h1>
+<ul class="notices">
+  <li>HTML practical submission</li>
+  <li>CSS workshop registration</li>
+  <li>Mini project review</li>
+</ul>
+<p><a class="resource" href="https://developer.mozilla.org/">
+  Open learning resources</a></p>
+<label for="email">Email for updates </label>
+<input id="email" type="email" required placeholder="you@example.com">
+<button type="button">Subscribe demo</button>
+</body>
+</html>
+

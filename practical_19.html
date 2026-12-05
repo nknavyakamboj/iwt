@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Bootstrap Student Portal</title>
+<link rel="stylesheet"
+ href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-md bg-dark" data-bs-theme="dark"
+     aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Student Portal</a>
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#menu"
+      aria-controls="menu" aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <div class="navbar-nav">
+        <a class="nav-link" href="#courses">Courses</a>
+        <a class="nav-link" href="#help">Help</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="container py-4" id="home">
+  <h1>Welcome, Navya</h1>
+  <div class="row g-4">
+    <section class="col-md-6" id="courses">
+      <div class="card h-100"><div class="card-body">
+        <h2 class="card-title h4">Web Technologies</h2>
+        <p class="card-text">Learn HTML5, CSS3 and Bootstrap.</p>
+        <a class="btn btn-primary" href="#help">Ask for help</a>
+      </div></div>
+    </section>
+    <section class="col-md-6" id="help">
+      <h2 class="h4">Help Form</h2>
+      <form action="#">
+        <label for="email" class="form-label">Email address</label>
+        <input id="email" name="email" type="email"
+          class="form-control mb-3" required>
+        <button class="btn btn-success" type="submit">
+          Validate email</button>
+      </form>
+    </section>
+  </div>
+</main>
+<script
+ src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

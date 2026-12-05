@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Student Portal</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 Arial, sans-serif;
+       color: #172536; background: #f4f6f9; }
+header, nav, main { padding: 1rem; }
+header { background: #163b6b; color: white; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+main { max-width: 55rem; margin: auto; }
+section { background: white; padding: 1rem; margin: 1rem 0; }
+label, input { display: block; margin-bottom: .5rem; }
+button { padding: .6rem 1rem; cursor: pointer; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid #b24a00; outline-offset: 3px;
+}
+</style>
+</head>
+<body>
+<header><h1>Student Portal</h1><p>Welcome, Navya Kamboj</p></header>
+<nav aria-label="Main navigation">
+  <a href="#dashboard">Dashboard</a>
+  <a href="#courses">Courses</a><a href="#help">Help</a>
+</nav>
+<main>
+  <section id="dashboard"><h2>Dashboard</h2>
+    <p>Roll number: 2610990460</p></section>
+  <section id="courses"><h2>Your Courses</h2>
+    <p>Introduction to Web Technologies</p></section>
+  <section id="help"><h2>Request Help</h2>
+    <form id="helpForm">
+      <label for="query">Describe your question</label>
+      <input id="query" required maxlength="150">
+      <button type="submit">Preview request</button>
+    </form>
+    <p id="feedback" role="status"></p>
+  </section>
+</main>
+<script>
+document.getElementById('helpForm').addEventListener('submit',
+  function (event) {
+    event.preventDefault();
+    document.getElementById('feedback').textContent =
+      'Request preview ready. This demo does not send data.';
+  });
+</script>
+</body>
+</html>

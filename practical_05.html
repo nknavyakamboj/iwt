@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>College Event Media</title>
+<style>
+img, video { max-width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<header><h1>Campus Connect</h1></header>
+<main>
+  <figure>
+    <img src="event.jpg" alt="Students at a college event"
+         width="640" height="360">
+    <figcaption>College cultural and technical event.</figcaption>
+  </figure>
+  <h2>Event Announcement</h2>
+  <audio controls preload="metadata">
+    <source src="announcement.mp3" type="audio/mpeg">
+    Your browser does not support HTML audio.
+    <a href="announcement.mp3">Download the announcement</a>
+  </audio>
+  <p>Transcript: Welcome to Campus Connect. All students
+     are invited to participate in workshops and performances.</p>
+  <h2>Event Preview</h2>
+<video controls width="640" height="360"
+         poster="event.jpg" preload="metadata">
+    <source src="preview.mp4" type="video/mp4">
+    <track kind="captions" src="captions.vtt"
+           srclang="en" label="English" default>
+    Your browser does not support HTML video.
+  </video>
+</main>
+</body>
+</html>
